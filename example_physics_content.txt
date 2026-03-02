@@ -1,0 +1,63 @@
+# Basic Physics Concepts
+
+## Newton's Laws of Motion
+
+### First Law (Law of Inertia)
+An object at rest stays at rest and an object in motion stays in motion with the same speed and in the same direction unless acted upon by an unbalanced force.
+
+### Second Law
+The acceleration of an object as produced by a net force is directly proportional to the magnitude of the net force, in the same direction as the net force, and inversely proportional to the mass of the object.
+Formula: F = ma
+
+### Third Law
+For every action, there is an equal and opposite reaction.
+
+## Kinematic Equations
+
+When acceleration is constant:
+- v = v₀ + at
+- x = x₀ + v₀t + ½at²
+- v² = v₀² + 2a(x - x₀)
+- x = x₀ + ½(v₀ + v)t
+
+## Work and Energy
+
+Work is defined as W = F·d·cos(θ)
+Energy comes in many forms:
+- Kinetic Energy: KE = ½mv²
+- Potential Energy: PE = mgh (gravitational)
+
+## Momentum
+
+Momentum is defined as p = mv
+Conservation of momentum: In a closed system, total momentum is conserved.
+
+## Circular Motion
+
+Centripetal acceleration: a = v²/r
+Centripetal force: F = mv²/r = mω²r
+
+## Simple Harmonic Motion
+
+For a mass on a spring: F = -kx
+Period: T = 2π√(m/k)
+Frequency: f = 1/T
+
+## Waves
+
+Wave equation: v = fλ
+Where v is wave speed, f is frequency, and λ is wavelength.
+
+## Electricity Basics
+
+Ohm's Law: V = IR
+Power: P = VI = I²R = V²/R
+
+## Thermodynamics
+
+First Law: ΔU = Q - W
+Second Law: Entropy of an isolated system never decreases.
+
+---
+
+This content covers fundamental physics concepts that form the basis for understanding more complex physical phenomena. Each concept builds upon the others to create a comprehensive understanding of how objects move and interact in our universe.
